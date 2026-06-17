@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yosua Marcelinus Sinaga | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; background: #020617; color: #e2e8f0; }
+        .gradient-bg { background: radial-gradient(circle at 50% -20%, #0369a1 0%, #020617 70%); }
+        .project-btn { transition: all 0.3s ease; border: 1px solid #1e293b; }
+        .project-btn:hover { border-color: #0369a1; background: rgba(3, 105, 161, 0.05); }
+    </style>
+</head>
+<body class="gradient-bg min-h-screen py-20 px-6 md:px-20">
+
+    <main class="max-w-4xl mx-auto">
+        <header class="flex flex-col md:flex-row items-center gap-10 mb-20">
+            <div class="shrink-0">
+                <img src="assets/pp.jpg" alt="Yosua Marcelinus Sinaga" 
+                     class="w-40 h-40 rounded-2xl object-cover border border-slate-700 shadow-xl">
+            </div>
+            <div>
+                <h1 class="text-4xl font-bold mb-2">Yosua Marcelinus Sinaga</h1>
+                <h2 class="text-sky-400 font-medium tracking-wide text-sm uppercase mb-4">AI Engineer • Mobile & Front-End Developer</h2>
+                <p class="text-slate-400 leading-relaxed">
+                    Mahasiswa Informatika Universitas Sumatera Utara. Berfokus pada pengembangan solusi <i>Computer Vision</i>, <i>Front-End Development</i>, dan <i>Mobile App</i> yang efisien dan berdampak nyata bagi dunia.
+                </p>
+            </div>
+        </header>
+
+        <section class="grid md:grid-cols-2 gap-12 mb-20">
+            <div>
+                <h3 class="text-xs font-bold text-slate-500 uppercase tracking-widest mb-6">Education</h3>
+                <h4 class="font-semibold text-white">Universitas Sumatera Utara (USU)</h4>
+                <p class="text-sm text-slate-400 mt-1">Teknik Informatika</p>
+            </div>
+            <div>
+                <h3 class="text-xs font-bold text-slate-500 uppercase tracking-widest mb-6">Expertise</h3>
+                <ul class="text-sm text-slate-400 space-y-2">
+                    <li>• AI Agent & Computer Vision</li>
+                    <li>• Mobile & Front-End Development</li>
+                    <li>• System Analysis & Design</li>
+                    <li>• Data Engineering & Analytics</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="space-y-6 mb-20">
+            <h3 class="text-xs font-bold text-slate-500 uppercase tracking-widest mb-8">Featured Projects</h3>
+            
+            <a href="page/detail-petani-ai.html" class="project-btn block p-6 rounded-2xl">
+                <div class="flex justify-between items-start">
+                    <div>
+                        <h4 class="text-xl font-semibold mb-1">Petani AI <span class="text-slate-600 text-sm font-normal ml-2">2026</span></h4>
+                        <p class="text-slate-400 text-sm">Deteksi penyakit tanaman berbasis model ResNet50.</p>
+                    </div>
+                    <span class="text-sky-600 font-bold text-sm shrink-0 ml-4">View →</span>
+                </div>
+            </a>
+
+            <a href="page/detail-atlantic.html" class="project-btn block p-6 rounded-2xl">
+                <div class="flex justify-between items-start">
+                    <div>
+                        <h4 class="text-xl font-semibold mb-1">Atlantic Cafe Management <span class="text-slate-600 text-sm font-normal ml-2">2024</span></h4>
+                        <p class="text-slate-400 text-sm">Sistem Informasi Manajemen operasional untuk Atlantic Cafe.</p>
+                    </div>
+                    <span class="text-sky-600 font-bold text-sm shrink-0 ml-4">View →</span>
+                </div>
+            </a>
+
+            <a href="page/detail-flappy.html" class="project-btn block p-6 rounded-2xl">
+                <div class="flex justify-between items-start">
+                    <div>
+                        <h4 class="text-xl font-semibold mb-1">Game Flappy Bird <span class="text-slate-600 text-sm font-normal ml-2">2023</span></h4>
+                        <p class="text-slate-400 text-sm">Rekreasi klasik menggunakan Python & Pygame.</p>
+                    </div>
+                    <span class="text-sky-600 font-bold text-sm shrink-0 ml-4">View →</span>
+                </div>
+            </a>
+        </section>
+
+        <section class="border-t border-slate-800 pt-10">
+            <h3 class="text-xs font-bold text-slate-500 uppercase tracking-widest mb-6">Tech Stack & Expertise</h3>
+            <div class="flex flex-wrap gap-3 mb-8">
+                <span class="bg-slate-900 border border-slate-800 px-4 py-1.5 rounded-full text-xs text-slate-300">Flutter & Dart</span>
+                <span class="bg-slate-900 border border-slate-800 px-4 py-1.5 rounded-full text-xs text-slate-300">Python</span>
+                <span class="bg-slate-900 border border-slate-800 px-4 py-1.5 rounded-full text-xs text-slate-300">PostgreSQL & MySQL</span>
+                <span class="bg-slate-900 border border-slate-800 px-4 py-1.5 rounded-full text-xs text-slate-300">LLM Integration</span>
+                <span class="bg-slate-900 border border-slate-800 px-4 py-1.5 rounded-full text-xs text-slate-300">Software Engineering</span>
+            </div>
+
+            <div class="bg-slate-900/50 border border-slate-800 p-6 rounded-2xl">
+                <h4 class="font-semibold text-white mb-2">Team Collaboration</h4>
+                <p class="text-sm text-slate-400 leading-relaxed">
+                    Berpengalaman bekerja dalam lingkungan tim lintas disiplin, termasuk kolaborasi intensif dalam <b>Tim Teknologi Pertanian Indonesia</b> untuk pengembangan solusi agrikultur berbasis AI. Terbiasa menggunakan metodologi pengembangan sistem yang kolaboratif untuk mencapai target proyek tepat waktu.
+                </p>
+            </div>
+        </section>
+
+        <footer class="mt-20 pt-10 border-t border-slate-800">
+            <div class="flex gap-8 text-sm">
+                <a href="https://github.com/YosuaMSinaga" target="_blank" class="hover:text-sky-400 transition">GitHub</a>
+                <a href="mailto:yosuamarcelinus@email.com" class="hover:text-sky-400 transition">Email</a>
+            </div>
+        </footer>
+    </main>
+</body>
+</html>

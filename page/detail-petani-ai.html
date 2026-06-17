@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Petani AI | Project Detail</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { 
+            font-family: 'Inter', sans-serif; 
+            background: #020617; 
+            color: #e2e8f0; 
+        }
+        /* Latar belakang gradient yang senada dengan portofolio utama */
+        .gradient-bg { 
+            background: radial-gradient(circle at 50% -20%, #0369a1 0%, #020617 70%); 
+            min-height: 100vh;
+        }
+        .slider-container { transition: transform 0.8s cubic-bezier(0.4, 0, 0.2, 1); }
+    </style>
+</head>
+<body class="gradient-bg py-16 px-6">
+
+    <main class="max-w-4xl mx-auto">
+        <a href="../index.html" class="text-sky-400 hover:underline mb-8 inline-block">← Back to Portfolio</a>
+        
+        <div class="grid md:grid-cols-2 gap-12 items-start">
+            <div>
+                <h1 class="text-4xl font-bold mb-4">Petani AI</h1>
+                <p class="text-slate-400 mb-6 leading-relaxed">
+                    Aplikasi deteksi penyakit tanaman berbasis model ResNet50. Solusi agrikultur cerdas yang membantu petani mendiagnosis kondisi tanaman secara real-time melalui kamera smartphone dengan akurasi tinggi.
+                </p>
+                <div class="flex gap-2 mb-8">
+                    <span class="bg-slate-900 border border-slate-800 px-3 py-1 rounded text-xs text-sky-300">ResNet50</span>
+                    <span class="bg-slate-900 border border-slate-800 px-3 py-1 rounded text-xs text-sky-300">Flutter</span>
+                    <span class="bg-slate-900 border border-slate-800 px-3 py-1 rounded text-xs text-sky-300">AI Computer Vision</span>
+                </div>
+            </div>
+
+            <div class="relative w-64 h-[550px] mx-auto overflow-hidden rounded-[3rem] border-[8px] border-slate-800 bg-black shadow-2xl">
+                <div id="slider" class="flex w-[600%] h-full slider-container">
+                    <img src="../assets/slide1.jpg" class="w-1/6 h-full object-cover object-top">
+                    <img src="../assets/slide2.jpg" class="w-1/6 h-full object-cover object-top">
+                    <img src="../assets/slide3.jpg" class="w-1/6 h-full object-cover object-top">
+                    <img src="../assets/slide4.jpg" class="w-1/6 h-full object-cover object-top">
+                    <img src="../assets/slide5.jpg" class="w-1/6 h-full object-cover object-top">
+                    <img src="../assets/slide6.jpg" class="w-1/6 h-full object-cover object-top">
+                </div>
+            </div>
+        </div>
+
+        <section class="mt-20 border-t border-slate-800 pt-10">
+            <h3 class="text-xl font-semibold mb-4">Tentang Proyek Ini</h3>
+            <div class="grid md:grid-cols-2 gap-8 text-slate-400 text-sm leading-relaxed">
+                <p>
+                    Petani AI dirancang untuk mengatasi masalah keterlambatan penanganan hama dan penyakit tanaman di <b>sektor pertanian</b>. Dengan mengintegrasikan arsitektur ResNet50, model mampu mengenali pola kerusakan daun yang kompleks secara efisien.
+                </p>
+                <p>
+                    Pengembangan antarmuka menggunakan Flutter memastikan pengalaman pengguna yang intuitif bagi petani, dengan waktu respons yang sangat cepat meski dijalankan pada perangkat dengan spesifikasi terbatas.
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        let currentSlide = 0;
+        const totalSlides = 6; // Disesuaikan menjadi 6 slide
+        const slider = document.getElementById('slider');
+
+        function autoSlide() {
+            currentSlide = (currentSlide + 1) % totalSlides;
+            // Perhitungan: (100 / 6) = 16.66% per slide
+            slider.style.transform = `translateX(-${currentSlide * 16.66}%)`;
+        }
+
+        setInterval(autoSlide, 3000);
+    </script>
+</body>
+</html>
