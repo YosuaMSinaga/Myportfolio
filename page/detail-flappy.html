@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flappy Bird | Project Detail</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { font-family: 'Inter', sans-serif; background: #020617; color: #e2e8f0; }
+        .gradient-bg { background: radial-gradient(circle at 50% -20%, #0369a1 0%, #020617 70%); min-height: 100vh; }
+    </style>
+</head>
+<body class="gradient-bg py-16 px-6">
+
+    <main class="max-w-4xl mx-auto">
+        <a href="../index.html" class="text-sky-400 hover:underline mb-8 inline-block">← Back to Portfolio</a>
+        
+        <div class="grid md:grid-cols-2 gap-12 items-start">
+            <div class="space-y-8">
+                <div>
+                    <h1 class="text-4xl font-bold mb-4">Game Flappy Bird</h1>
+                    <p class="text-slate-400 mb-6 leading-relaxed">
+                        Rekreasi game klasik Flappy Bird menggunakan Python dan library Pygame. Proyek ini berfokus pada logika <i>game loop</i>, deteksi tabrakan, dan manajemen aset.
+                    </p>
+                    <div class="flex gap-2">
+                        <span class="bg-slate-900 border border-slate-800 px-3 py-1 rounded text-xs text-sky-300">Python</span>
+                        <span class="bg-slate-900 border border-slate-800 px-3 py-1 rounded text-xs text-sky-300">Pygame</span>
+                    </div>
+                </div>
+
+                <section class="border-t border-slate-800 pt-8">
+                    <h3 class="text-xl font-semibold mb-4 text-white">Tentang Proyek Ini</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Proyek ini merupakan tantangan pengembangan game sederhana yang menguji pemahaman terhadap koordinat objek dan respon input pemain. Mekanik utama melibatkan gravitasi karakter dan pergerakan rintangan secara kontinu.
+                    </p>
+                </section>
+            </div>
+
+            <div class="relative w-64 h-[550px] mx-auto overflow-hidden rounded-[3rem] border-[8px] border-slate-800 bg-black shadow-2xl">
+                <video autoplay loop muted playsinline class="w-full h-full object-cover">
+                    <source src="../assets/flappybird.mp4" type="video/mp4">
+                    Browser Anda tidak mendukung tag video.
+                </video>
+            </div>
+        </div>
+    </main>
+
+</body>
+</html>
