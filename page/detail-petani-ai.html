@@ -1,79 +1,167 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="en" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Petani AI | Project Detail</title>
+    <title>Petani AI — Portfolio Detail</title>
     <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <style>
         body { 
             font-family: 'Inter', sans-serif; 
-            background: #020617; 
-            color: #e2e8f0; 
+            background-color: #f8fafc; 
+            color: #334155; 
+            margin: 0;
+            padding: 0;
         }
-        /* Latar belakang gradient yang senada dengan portofolio utama */
-        .gradient-bg { 
-            background: radial-gradient(circle at 50% -20%, #0369a1 0%, #020617 70%); 
-            min-height: 100vh;
+        /* Card box styling */
+        .card-box { 
+            background: #ffffff; 
+            border: 1px solid #e2e8f0; 
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.03); 
+            transition: all 0.3s ease; 
+        }
+        .card-box:hover { 
+            border-color: #2563eb; 
+            transform: translateY(-2px); 
+            box-shadow: 0 10px 15px -3px rgba(37, 99, 235, 0.08); 
+        }
+        /* Full width header */
+        .full-header {
+            background-color: #171c30;
+            color: #ffffff;
+            width: 100%;
+            border-bottom: 2px solid #2a3459;
+        }
+        /* Full width footer */
+        .full-footer {
+            background-color: #171c30;
+            color: #ffffff;
+            width: 100%;
+            border-top: 2px solid #2a3459;
+        }
+        .section-divider {
+            height: 4px;
+            width: 80px;
+            background: linear-gradient(to right, #3b82f6, #93c5fd);
+            border-radius: 9999px;
+            margin: 1rem auto 0 auto;
+        }
+        /* Unique Section Title Styling */
+        .section-title {
+            font-size: 1.125rem;
+            font-weight: 800;
+            letter-spacing: 0.05em;
+            background: linear-gradient(to right, #2563eb, #3b82f6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-transform: uppercase;
         }
         .slider-container { transition: transform 0.8s cubic-bezier(0.4, 0, 0.2, 1); }
     </style>
 </head>
-<body class="gradient-bg py-16 px-6">
+<body class="min-h-screen flex flex-col justify-between">
 
-    <main class="max-w-4xl mx-auto">
-        <a href="../index.html" class="text-sky-400 hover:underline mb-8 inline-block">← Back to Portfolio</a>
+    <!-- 1. HEADER -->
+    <header class="full-header py-10 px-4 sm:px-6 lg:px-8 text-center shadow-md">
+        <div class="max-w-4xl mx-auto space-y-3">
+            <h1 class="text-3xl sm:text-5xl font-extrabold text-white tracking-tight uppercase">
+                Petani AI
+            </h1>
+            <p class="text-blue-400 font-semibold text-sm sm:text-base tracking-wide">
+                Project Detail & Demonstration
+            </p>
+            <div class="section-divider"></div>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="max-w-4xl w-full mx-auto space-y-10 py-12 px-4 sm:px-6 lg:px-8 my-auto">
         
-        <div class="grid md:grid-cols-2 gap-12 items-start">
-            <div>
-                <h1 class="text-4xl font-bold mb-4">Petani AI</h1>
-                <p class="text-slate-400 mb-6 leading-relaxed">
-                    Aplikasi deteksi penyakit tanaman berbasis model ResNet50. Solusi agrikultur cerdas yang membantu petani mendiagnosis kondisi tanaman secara real-time melalui kamera smartphone dengan akurasi tinggi.
-                </p>
-                <div class="flex gap-2 mb-8">
-                    <span class="bg-slate-900 border border-slate-800 px-3 py-1 rounded text-xs text-sky-300">ResNet50</span>
-                    <span class="bg-slate-900 border border-slate-800 px-3 py-1 rounded text-xs text-sky-300">Flutter</span>
-                    <span class="bg-slate-900 border border-slate-800 px-3 py-1 rounded text-xs text-sky-300">AI Computer Vision</span>
-                </div>
-            </div>
-
-            <div class="relative w-64 h-[550px] mx-auto overflow-hidden rounded-[3rem] border-[8px] border-slate-800 bg-black shadow-2xl">
-                <div id="slider" class="flex w-[600%] h-full slider-container">
-                    <img src="../assets/slide1.jpg" class="w-1/6 h-full object-cover object-top">
-                    <img src="../assets/slide2.jpg" class="w-1/6 h-full object-cover object-top">
-                    <img src="../assets/slide3.jpg" class="w-1/6 h-full object-cover object-top">
-                    <img src="../assets/slide4.jpg" class="w-1/6 h-full object-cover object-top">
-                    <img src="../assets/slide5.jpg" class="w-1/6 h-full object-cover object-top">
-                    <img src="../assets/slide6.jpg" class="w-1/6 h-full object-cover object-top">
-                </div>
-            </div>
+        <!-- BACK BUTTON -->
+        <div>
+            <a href="../index.html" class="inline-flex items-center gap-2 text-xs font-bold text-blue-600 hover:text-blue-700 bg-blue-50 px-4 py-2 rounded-xl border border-blue-100 transition-all hover:-translate-x-1">
+                ← Back to Portfolio
+            </a>
         </div>
 
-        <section class="mt-20 border-t border-slate-800 pt-10">
-            <h3 class="text-xl font-semibold mb-4">Tentang Proyek Ini</h3>
-            <div class="grid md:grid-cols-2 gap-8 text-slate-400 text-sm leading-relaxed">
-                <p>
-                    Petani AI dirancang untuk mengatasi masalah keterlambatan penanganan hama dan penyakit tanaman di <b>sektor pertanian</b>. Dengan mengintegrasikan arsitektur ResNet50, model mampu mengenali pola kerusakan daun yang kompleks secara efisien.
-                </p>
-                <p>
-                    Pengembangan antarmuka menggunakan Flutter memastikan pengalaman pengguna yang intuitif bagi petani, dengan waktu respons yang sangat cepat meski dijalankan pada perangkat dengan spesifikasi terbatas.
-                </p>
+        <!-- MAIN GRID: Phone Mockup Slider on Left, About & Tech Stack on Right -->
+        <div class="grid lg:grid-cols-12 gap-8 items-start">
+            
+            <!-- LEFT: Phone Mockup Slider (Image Carousel Preview) -->
+            <div class="lg:col-span-5 flex flex-col items-center">
+                <div class="w-full space-y-2">
+                    <h3 class="text-[11px] font-bold text-slate-400 uppercase tracking-widest px-1">System Demonstration</h3>
+                    <div class="flex flex-col items-center justify-center py-2">
+                        <div class="relative w-56 h-[460px] overflow-hidden rounded-[2.5rem] border-[6px] border-slate-800 bg-black shadow-xl">
+                            <div id="slider" class="flex w-[600%] h-full slider-container">
+                                <img src="../assets/slide1.jpg" class="w-1/6 h-full object-cover object-top">
+                                <img src="../assets/slide2.jpg" class="w-1/6 h-full object-cover object-top">
+                                <img src="../assets/slide3.jpg" class="w-1/6 h-full object-cover object-top">
+                                <img src="../assets/slide4.jpg" class="w-1/6 h-full object-cover object-top">
+                                <img src="../assets/slide5.jpg" class="w-1/6 h-full object-cover object-top">
+                                <img src="../assets/slide6.jpg" class="w-1/6 h-full object-cover object-top">
+                            </div>
+                        </div>
+                
+                    </div>
+                </div>
             </div>
-        </section>
+
+            <!-- RIGHT: About This Project & Tech Stack -->
+            <div class="lg:col-span-7 space-y-6">
+                <!-- About This Project -->
+                <div class="card-box p-6 rounded-2xl space-y-3">
+                    <h3 class="section-title">About This Project</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed text-justify">
+                        Petani AI is designed to address delayed handling of plant pests and diseases in the agricultural sector. By integrating the ResNet50 architecture, the model efficiently recognizes complex leaf damage patterns. The Flutter-based interface ensures an intuitive user experience for farmers with fast response times even on low-spec devices.
+                    </p>
+                </div>
+
+                <!-- Tech Stack -->
+                <div class="card-box p-6 rounded-2xl space-y-3 flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-xs font-bold text-slate-400 uppercase tracking-widest mb-3">Tech Stack</h3>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1 rounded-xl bg-slate-50 border border-slate-200 text-xs font-bold text-slate-700 shadow-sm">ResNet50</span>
+                            <span class="px-3 py-1 rounded-xl bg-slate-50 border border-slate-200 text-xs font-bold text-slate-700 shadow-sm">Flutter</span>
+                            <span class="px-3 py-1 rounded-xl bg-slate-50 border border-slate-200 text-xs font-bold text-slate-700 shadow-sm">AI Computer Vision</span>
+                        </div>
+                    </div>
+                    <div class="pt-4 border-t border-slate-100 mt-4">
+                        <span class="text-[10px] text-slate-400 font-mono uppercase tracking-wider block">Year: 2026</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
     </main>
+
+    <!-- 2. FOOTER -->
+    <footer class="full-footer py-8 px-4 sm:px-6 lg:px-8 shadow-md mt-12">
+        <div class="max-w-4xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-sm">
+            <p class="text-slate-400">© 2026 Yosua Marcelinus Sinaga</p>
+            <div class="flex gap-6">
+                <a href="https://github.com/YosuaMSinaga" target="_blank" class="text-slate-200 hover:text-blue-400 transition-colors font-semibold">GitHub</a>
+                <a href="https://www.linkedin.com/in/yosuamarcelinussinaga" target="_blank" class="text-slate-200 hover:text-blue-400 transition-colors font-semibold">LinkedIn</a>
+               
+            </div>
+        </div>
+    </footer>
 
     <script>
         let currentSlide = 0;
-        const totalSlides = 6; // Disesuaikan menjadi 6 slide
+        const totalSlides = 6;
         const slider = document.getElementById('slider');
 
         function autoSlide() {
             currentSlide = (currentSlide + 1) % totalSlides;
-            // Perhitungan: (100 / 6) = 16.66% per slide
             slider.style.transform = `translateX(-${currentSlide * 16.66}%)`;
         }
 
         setInterval(autoSlide, 3000);
     </script>
+
 </body>
 </html>
